@@ -1,0 +1,8 @@
+# Goal：客户端希望数到的目标数字
+int32 target
+---
+# Result：服务端实际数到的数字
+int32 final_count
+---
+# Feedback：当前已经数到的数字
+int32 current_count
